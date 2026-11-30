@@ -1,0 +1,24 @@
+name: rnaseq_analysis
+
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+
+dependencies:
+  - r-base=4.4
+  - bioconductor-tximport
+  - bioconductor-deseq2
+  - bioconductor-apeglm
+  - bioconductor-limma
+  - bioconductor-summarizedexperiment
+  - bioconductor-genomicfeatures
+  - r-mcpcounter=1.1.0
+  - r-epic=1.1.7
+  - r-ggplot2
+  - r-pheatmap
+  - r-dplyr
+  - r-tibble
+  - r-readr
+  - r-ggrepel
+  - r-rcolorbrewer

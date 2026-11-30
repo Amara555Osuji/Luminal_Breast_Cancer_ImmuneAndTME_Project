@@ -1,0 +1,2 @@
+run_accession	experiment_accession	sample_accession	library_layout	instrument_platform	instrument_model	fastq_ftp	fastq_md5	fastq_bytes
+SRR40470979	SRX35065667	SAMN62835258	PAIRED	ILLUMINA	Illumina NovaSeq 6000	ftp.sra.ebi.ac.uk/vol1/fastq/SRR404/079/SRR40470979/SRR40470979_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR404/079/SRR40470979/SRR40470979_2.fastq.gz	b0535f7c53ba0ed7f745e4a61d3ca35d;3c6bee0abab31d3e4ec6b50933b99806	2704233007;2758250510

@@ -1,0 +1,86 @@
+# Operating system and IDE files
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Raw sequencing data
+data/raw/
+data/processed/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+
+# Alignment files
+*.bam
+*.bai
+*.sam
+*.cram
+
+# Large reference files
+*.fa
+*.fa.gz
+*.fasta
+*.fasta.gz
+*.gtf
+*.gtf.gz
+*.fai
+
+# Nextflow intermediate files
+work/
+.nextflow/
+.nextflow.log*
+.nextflow.history
+results/fetchngs/
+
+# Containers and environments
+containers/
+singularity_cache/
+*.sif
+*.img
+.conda/
+envs/
+.venv/
+
+# Logs and temporary files
+logs/
+*.log
+*.err
+*.out
+tmp/
+temp/
+hs_err_pid*
+
+# Compressed archives
+*.zip
+*.tar
+*.tar.gz
+
+# Large intermediate R objects
+*.rds
+*.RData
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Exclude RNA-seq intermediate files but retain MultiQC report
+results/rnaseq/*
+!results/rnaseq/multiqc/
+results/rnaseq/multiqc/*
+!results/rnaseq/multiqc/star_salmon/
+results/rnaseq/multiqc/star_salmon/*
+!results/rnaseq/multiqc/star_salmon/multiqc_report.html
+
+# Exclude local development environments
+.venv/
+.idea/
+.vscode/

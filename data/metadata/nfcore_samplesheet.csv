@@ -1,0 +1,7 @@
+sample,fastq_1,fastq_2,strandedness
+GSM8266838,data/raw/fetchngs/fastq/SRX24548288_SRR29022839_1.fastq.gz,data/raw/fetchngs/fastq/SRX24548288_SRR29022839_2.fastq.gz,auto
+GSM8266836,data/raw/fetchngs/fastq/SRX24548286_SRR29022841_1.fastq.gz,data/raw/fetchngs/fastq/SRX24548286_SRR29022841_2.fastq.gz,auto
+GSM10018203,data/raw/fetchngs/fastq/SRX35065667_SRR40470979_1.fastq.gz,data/raw/fetchngs/fastq/SRX35065667_SRR40470979_2.fastq.gz,auto
+GSM10018205,data/raw/fetchngs/fastq/SRX35065669_SRR40470977_1.fastq.gz,data/raw/fetchngs/fastq/SRX35065669_SRR40470977_2.fastq.gz,auto
+GSM10018207,data/raw/fetchngs/fastq/SRX35065671_SRR40470975_1.fastq.gz,data/raw/fetchngs/fastq/SRX35065671_SRR40470975_2.fastq.gz,auto
+GSM10018209,data/raw/fetchngs/fastq/SRX35065673_SRR40470970_1.fastq.gz,data/raw/fetchngs/fastq/SRX35065673_SRR40470970_2.fastq.gz,auto

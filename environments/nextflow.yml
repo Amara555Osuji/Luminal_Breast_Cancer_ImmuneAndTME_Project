@@ -1,0 +1,12 @@
+name: nextflow_env
+
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+
+dependencies:
+  - nextflow=25.04.8
+  - openjdk=17
+  - fastqc
+  - multiqc=1.35

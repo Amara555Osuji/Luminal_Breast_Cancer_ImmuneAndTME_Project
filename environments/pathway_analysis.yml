@@ -1,0 +1,17 @@
+name: pathway_analysis
+
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+
+dependencies:
+  - r-base=4.4
+  - bioconductor-clusterprofiler=4.14.0
+  - bioconductor-fgsea=1.32.2
+  - bioconductor-org.hs.eg.db=3.20.0
+  - bioconductor-annotationdbi
+  - bioconductor-enrichplot=1.26.1
+  - r-msigdbr=26.1.1
+  - r-ggplot2=4.0.4
+  - r-dplyr=1.2.1
