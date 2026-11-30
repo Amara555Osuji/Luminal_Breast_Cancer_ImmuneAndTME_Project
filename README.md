@@ -10,7 +10,7 @@
 Amarachukwu Iyke-Osuji  
 Georgetown University  
 BINF5240  
-29/01/2026
+29/11/2026
 
 
 ---
@@ -33,13 +33,14 @@ BINF5240
 - [HPC Execution](#hpc-execution)
 - [Results](#results)
 - [Integrated Biological Interpretation](#integrated-biological-interpretation)
-- [Testing and Reproducibility](#testing-and-reproducibility)
 - [Limitations](#limitations)
 - [Conclusion](#conclusion)
 - [Future Directions](#future-directions)
-- [Data Availability](#data-availability)
+- [Data Resources](#public-data-resources)
 - [References](#references)
 - [Acknowledgments](#acknowledgments)
+- [Author](#author)
+
 
 ---
 
@@ -49,7 +50,7 @@ Luminal A and Luminal B breast cancers exhibit distinct molecular characteristic
 
 Differential expression analysis identified 413 statistically significant genes at a false discovery rate (FDR) below 0.05. Both cellular estimation methods indicated higher mean CD8 T cell and B cell representation in Luminal B and higher fibroblast and endothelial cell representation in Luminal A. However, no cellular population comparisons reached statistical significance. Hallmark enrichment analysis identified 28 significant gene sets, with Luminal B exhibiting enrichment of proliferation-associated and interferon-responsive signatures, while Luminal A exhibited enrichment of inflammatory, complement-associated, and epithelial-mesenchymal transition-associated signatures. Gene Ontology analysis identified 18 significantly enriched biological processes, including vascular development and extracellular matrix organization.
 
-These findings suggest that immune-associated differences between luminal breast cancer subtypes most likely involve distinct transcriptional activities and stromal characteristics rather than cellular abundance alone.
+These findings suggest that immune-associated differences between luminal breast cancer subtypes may involve distinct transcriptional activities and stromal characteristics rather than cellular abundance alone.
 
 
 ## Scientific Background
@@ -105,6 +106,22 @@ and Sequence Read Archive (SRA).
 
 The dataset consists of six samples representing two independent
 BioProjects, with three Luminal A and three Luminal B samples.
+
+
+### Original GEO Studies
+
+The six RNA sequencing samples were selected from two publicly
+available Gene Expression Omnibus (GEO) Series datasets:
+
+| GEO Series | BioProject | Luminal A | Luminal B | Total samples selected |
+|---|---|---:|---:|---:|
+| [GSE267444](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267444) | PRJNA1111520 | 1 | 1 | 2 |
+| [GSE345865](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE345865) | PRJNA1522262 | 2 | 2 | 4 |
+
+The original GEO Series records provide information about
+the study design, sample characteristics, experimental
+protocols, and associated sequencing data.
+
 
 ### Sample Metadata
 
@@ -1272,11 +1289,7 @@ and Luminal B breast cancers may differ in both
 microenvironment-associated cellular representation
 and transcriptional activities.
 
-Luminal A exhibited descriptive enrichment of stromal
-components, including endothelial cells and fibroblast-
-associated populations, together with enrichment of
-inflammatory and extracellular matrix-associated
-transcriptional programs.
+Luminal A exhibited higher mean estimated stromal representation, including endothelial cells and fibroblast-associated populations, together with enrichment of inflammatory, complement-associated, and epithelial–mesenchymal transition-associated transcriptional programs.
 
 Luminal B exhibited higher estimated CD8 T-cell and
 B-cell representation, together with enrichment of
@@ -1367,6 +1380,19 @@ must be obtained or regenerated separately.
 ---
 
 ## References
+
+
+### Original RNA Sequencing Datasets
+
+- National Center for Biotechnology Information (NCBI).
+  Gene Expression Omnibus (GEO). Series GSE267444.
+  BioProject PRJNA1111516.
+  https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267444
+
+- National Center for Biotechnology Information (NCBI).
+  Gene Expression Omnibus (GEO). Series GSE345865.
+  BioProject PRJNA1522262.
+  https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE345865
 
 ### Breast Cancer and Tumor Microenvironment
 
